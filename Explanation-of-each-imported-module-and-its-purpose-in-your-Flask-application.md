@@ -1,8 +1,7 @@
-Welcome to the BIT-PDFTools-Using-Flask wiki!
-
-
 <html>
 <body>
+<!--StartFragment--><html><head></head><body><p>Here is the corrected table format:</p>
+
 Module | Purpose
 -- | --
 Flask & Extensions | Web app framework, session management, templates
@@ -19,8 +18,6 @@ docx2pdf, reportlab | Word-to-PDF conversion, custom PDFs
 PyMuPDF (fitz) | Advanced PDF handling
 dotenv | Secure environment variable management
 
-
-<hr>
 
 </body>
 </html>
