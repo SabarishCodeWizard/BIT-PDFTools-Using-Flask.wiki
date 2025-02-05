@@ -1,15 +1,15 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Here is the explanation in a <strong>table format</strong> for better clarity:</p>
+<!--StartFragment--><html><head></head><body><p>Here is the information presented in a professional table format:</p>
 
-Route | Path | Methods | Function | Process
+Route | Path | Methods | Description | Process
 -- | -- | -- | -- | --
-Login | /login | GET, POST | login() | - GET: Displays login.html.  - POST:  1. Gets email & idToken.  2. Verifies token using Firebase.  3. Saves user_email in session.  4. Sets accepted_terms = False.  5. Redirects to /terms.  6. If authentication fails, returns 401 Unauthorized.
-Register | /register | GET, POST | register() | - GET: Displays register.html.  - POST:  1. Gets name, email, phone, password, confirm_password.  2. Checks if passwords match.  3. Creates a Firebase user.  4. Sends a Thank You email.  5. Redirects to /login.  6. If registration fails, shows an error.
-Logout | /logout | GET | logout() | - Clears session data.  - Redirects to /login.
-Home | / | GET | home() | - If not logged in, redirects to /login.  - If terms not accepted, redirects to /terms.  - If authenticated and accepted terms, loads home.html.
+Login | /login | GET, POST | Handles user authentication via Firebase. | - GET: Renders login.html.  - POST: Retrieves email and idToken, verifies with Firebase, stores session data, and redirects to /terms.  - If authentication fails, returns a 401 Unauthorized error.
+Register | /register | GET, POST | Handles new user registration. | - GET: Renders register.html.  - POST: Collects user details (name, email, phone, password).  - Validates password confirmation.  - Creates a Firebase user (auth.create_user).  - Sends a Thank You email (send_thank_you_email).  - Redirects to /login upon successful registration.  - Displays an error if registration fails.
+Logout | /logout | GET | Logs out the user and clears session. | - Clears session data (session.clear()).  - Redirects to /login.
+Home | / | GET | Displays the home page after verifying authentication and terms acceptance. | - If not logged in, redirects to /login.  - If terms not accepted, redirects to /terms.  - If authenticated and terms accepted, renders home.html.
 
 
-<p>Let me know if you need any modifications! 😊</p></body></html><!--EndFragment-->
+<p>This format ensures clarity and professionalism in presenting Flask authentication routes. 🚀</p></body></html><!--EndFragment-->
 </body>
 </html>
