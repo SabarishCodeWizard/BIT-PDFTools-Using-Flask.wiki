@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Here is the information presented in a professional table format:</p>
+<!--StartFragment--><html><head></head><body>
 
 Route | Path | Methods | Description | Process
 -- | -- | -- | -- | --
@@ -10,6 +10,6 @@ Logout | /logout | GET | Logs out the user and clears session. | - Clears sessio
 Home | / | GET | Displays the home page after verifying authentication and terms acceptance. | - If not logged in, redirects to /login.  - If terms not accepted, redirects to /terms.  - If authenticated and terms accepted, renders home.html.
 
 
-<p>This format ensures clarity and professionalism in presenting Flask authentication routes. 🚀</p></body></html><!--EndFragment-->
+</body></html><!--EndFragment-->
 </body>
 </html>
