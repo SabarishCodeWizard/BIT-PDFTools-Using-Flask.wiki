@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Here is the corrected table format:</p>
+<!--StartFragment--><html><head></head><body>
 
 Module | Purpose
 -- | --
