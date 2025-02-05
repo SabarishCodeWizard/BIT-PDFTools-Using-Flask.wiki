@@ -10,5 +10,6 @@ Logout | /logout | GET | logout() | - Clears session data.  - Redirects to /logi
 Home | / | GET | home() | - If not logged in, redirects to /login.  - If terms not accepted, redirects to /terms.  - If authenticated and accepted terms, loads home.html.
 
 
+<p>Let me know if you need any modifications! 😊</p></body></html><!--EndFragment-->
 </body>
 </html>
