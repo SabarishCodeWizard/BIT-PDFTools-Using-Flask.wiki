@@ -2,6 +2,8 @@
 ## Hosting
 
 The application is hosted at [https://bittranslator.pythonanywhere.com/](https://bittranslator.pythonanywhere.com/).
+<br>
+The application is hosted at [https://bittools.onrender.com/](https://bittools.onrender.com/).
 
  # BIT Translator & PDF Tools
 
